@@ -8,7 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - run: unzip -o NEON_SCHEDULE_fixed.zip
+      - run: unzip -o NEON_SCHEDULE_Android_Project.zip
 
       - uses: actions/setup-java@v4
         with:
